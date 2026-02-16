@@ -1,6 +1,4 @@
-﻿using static System.Runtime.InteropServices.JavaScript.JSType;
-
-namespace POOConcepts.Core;
+﻿namespace POOConcepts.Core;
 
 public abstract class Employee : IPay
 {
